@@ -1,2 +1,2 @@
-# empty
-Empty Repository
+# Description
+This repository is intentionally left empty.
